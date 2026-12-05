@@ -10,7 +10,7 @@ The bridge forms a secure bidirectional control loop between your WhatsApp and l
 
 ```mermaid
 flowchart LR
-    subgraph OperatorSide["Operador WhatsApp"]
+    subgraph OperatorSide["WhatsApp Operator"]
         Operator["WhatsApp Operator<br/><code>WHATSAPP_OPERATOR_ID</code>"]
     end
 
@@ -64,11 +64,11 @@ flowchart LR
 
 [ZapForge](https://zapforge.com.br) includes built-in support for Herdr WAHA out of the box, with native HMAC-SHA512 request signing, operator whitelisting, and an outbound API authenticated by `token` and `instance` headers (`POST /send/text`). The `/send/text` endpoint accepts direct-chat numbers only, so group and community channels are frozen by default and alerts go to the operator by DM.
 
-1. In your ZapForge dashboard, navigate to **Canais** &rarr; **Herdr WAHA** (or go to your instance settings &rarr; **Integrações** &rarr; **Herdr WAHA**).
+1. In your ZapForge dashboard, navigate to **Canais** (Channels) &rarr; **Herdr WAHA** (or go to your instance settings &rarr; **Integrações** (Integrations) &rarr; **Herdr WAHA**).
 2. Enter your bridge endpoint URL (e.g. `https://your-tunnel.example.com` or `http://127.0.0.1:8080`).
 3. Enter your operator WhatsApp phone number (e.g. `5511999999999`).
 4. Generate or enter your shared HMAC secret key.
-5. Click **Salvar integração** and optionally **Testar conexão**.
+5. Click **Salvar integração** (Save integration) and optionally **Testar conexão** (Test connection).
 6. On your host where Herdr is installed, export the environment variables and run `python3 herdr_waha.py`.
 
 ---
